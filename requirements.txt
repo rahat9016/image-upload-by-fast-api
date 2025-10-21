@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+cloudinary==1.41.0
+python-multipart
